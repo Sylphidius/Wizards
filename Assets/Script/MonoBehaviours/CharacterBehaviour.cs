@@ -21,7 +21,7 @@ public class CharacterBehaviour : MonoBehaviour, ICharacter
 
 
     private FightManagerBehaviour fightManager;
-
+    public int CurrentPressure => currentPressure;
     public Statistics FightStats => fightStats;
 
     // Récupère (et met en cache) le FightManager présent dans la scène

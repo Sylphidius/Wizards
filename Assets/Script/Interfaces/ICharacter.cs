@@ -11,6 +11,7 @@ public interface ICharacter
     void InitFightStats();
     FightManagerBehaviour FightManager { get; }
     Statistics FightStats { get; }
+    int CurrentPressure { get; }
 }
 
 public enum Team 
